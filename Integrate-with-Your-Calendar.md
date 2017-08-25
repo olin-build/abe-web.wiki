@@ -1,6 +1,6 @@
 One of ABE's most useful features is the ability to generate an ICS feed you can add to your own calendar, such as Google Calendar or Outlook Calendar. There are a few steps to get it set up, but it's not hard.
 
-Once it's set up, you'll receive new events automatically. **However, please note that the refresh frequency will vary depending on your calendar platform.** Google Calendar supposedly updates once every 24 hours, but users online have complained about longer delays. The calendar in the Outlook desktop application defaults to updating once every __INSERT TIME HERE__. You can change the refresh frequency though. (Unfortunately, doing so in Google Calendar is not possible.)
+Once it's set up, you'll receive new events automatically. **However, please note that the refresh frequency will vary depending on your calendar platform.** Google Calendar supposedly updates once every 24 hours, but users online have complained about longer delays. The calendar in the Outlook desktop application should update once every 30 minutes.
 
 **Please note that any edits you make to an event on your calendar will not be reflected on ABE.** In other words, information only flows one way: from ABE to your calendar (and not the other way around).
 
