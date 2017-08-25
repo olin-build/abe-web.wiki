@@ -1,13 +1,13 @@
 
 One of ABE's most useful features is the ability to generate an ICS feed you can add to your own calendar, such as Google Calendar or Outlook Calendar. There are a few steps to get it set up, but it's really not hard.
 
+### An important note
 Once it's set up, you'll receive new events automatically. **However, please note that the refresh frequency will vary depending on your calendar platform.** Google Calendar supposedly updates once every 24 hours, but users online have complained about longer delays. The calendar in the Outlook desktop application defaults to updating once every __INSERT TIME HERE__. You can change the refresh frequency though. (Unfortunately, doing so in Google Calendar is not possible.)
 
 # Step 1: Generate an ICS Feed in ABE
 
 <img src="http://imgur.com/S7IMUxT.png" align="right" width="40%" alt="events.olin.build sidebar"/>
 First you'll need to get an ICS feed (a link) to ABE that you can add to your calendar. You can customize it so that you only get events tagged with certain labels.
-
 
   1) Go to [events.olin.build](http://events.olin.build)
   2) In the sidebar under *Filter*, select the tags you want to include in your feed
