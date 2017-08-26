@@ -6,7 +6,7 @@ Once it's set up, you'll receive new events automatically. **However, please not
 
 # Step 1: Generate an ICS Feed in ABE
 
-<img src="http://imgur.com/S7IMUxT.png" align="right" width="40%" alt="events.olin.build sidebar"/>
+<img src="http://imgur.com/K38xgg4.png" align="right" width="40%" alt="events.olin.build sidebar"/>
 First you'll need to get an ICS feed (a link) to ABE that you can add to your calendar. You can customize it so that you only get events tagged with certain labels.
 
   1) Go to [events.olin.build](http://events.olin.build)
